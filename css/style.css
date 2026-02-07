@@ -1,0 +1,83 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+/*header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;/*これらはそろえるのに便利*/
+    padding: 20px;
+    background-color: #333;
+    color: #f1ff00;
+}
+/*main*/
+main{
+    max-width: 800px;
+    margin: 0 auto;/*これがコンテンツを中央にそろえる*/
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+/*table*/
+table{
+    width: 100%;
+    border-collapse: collapse;/*これはテーブル要素の隙間を埋めるか決める*/
+    margin: 20px 0;
+    background-color: #fff;
+}
+caption{
+    background-color: #333;
+    color: #f1ff00;
+    padding: 15px 0;
+    font-weight: bold;
+}
+th, td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+th{
+    background-color: #333;
+    color: #f1ff00;
+}
+
+/*form*/
+fieldset div{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+fieldset{
+    border: 2px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+}
+legend{
+    background-color: #333;
+    color: #f1ff00;
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+input, select{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.button{
+    background-color: #333;
+    color: #f1ff00;
+    width: 100px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: #555;
+    box-shadow: 0 2px 1px rgba(0, 0, 0, 0.1);
+}
+/*footer*/
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+}
