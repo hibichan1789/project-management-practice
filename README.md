@@ -1,10 +1,11 @@
 # プロジェクト管理サイト練習
 ## 修正点、変更内容
-project.htmlの修正
-style.cssの作成
+- project.htmlの修正
+- style.cssの作成
 
 ## 学んだこと
 htmlのselectにoptionを入れることで選択肢を作れる  
+flexboxの何となくの使い方
 ## 所感  
 gitの操作は結構慣れてる気がする  
 リモートリポジトリだけであるが、ブランチを分けてコードを書けてる  
