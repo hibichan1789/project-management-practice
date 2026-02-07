@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>プロジェクト管理</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>プロジェクト管理サービス</h1>
+            <h3>ユーザー名</h3>
+        </header>
+        <main>
+            <table>
+                <caption>プロジェクト</caption>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>プロジェクト名</th>
+                        <th>期限</th>
+                        <th>ステータス(進行中/完了)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>0001</td>
+                        <td>サンプル1</td>
+                        <td>2026/03/01</td>
+                        <td>進行中</td>
+                    </tr>
+                    <tr>
+                        <td>0002</td>
+                        <td>サンプル2</td>
+                        <td>2026/02/15</td>
+                        <td>完了</td>
+                    </tr>
+                </tbody>
+            </table>
+            <form>
+                <fieldset>
+                    <legend>新しいプロジェクトの情報</legend>
+                    <div>
+                        <label for="project-name">プロジェクト名</label>
+                        <input type="text" name="project-name" id="project-name">
+                    </div>
+                    <div>
+                        <label for="deadline">期限</label>
+                        <input type="date" name="deadline" id="deadline">
+                    </div>
+                    <div>
+                        <label for="priority">優先度</label>
+                        <select name="priority" id="priority">
+                            <option value="1">高</option>
+                            <option value="2">中</option>
+                            <option value="3">低</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input type="submit" value="追加">
+                    </div>
+                </fieldset>
+            </form>
+        </main>
+        <footer>
+            <p>&copy;hibichan1789</p>
+        </footer>
+    </body>
+</html>
